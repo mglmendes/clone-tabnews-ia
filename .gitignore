@@ -1,0 +1,13 @@
+node_modules/
+.next/
+/out/
+
+.env*
+!.env.example
+
+.vercel/
+
+# Sistema operacional e editores
+.DS_Store
+*.pem
+.vscode/
