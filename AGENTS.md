@@ -22,4 +22,3 @@ Implementação do [TabNews](https://tabnews.com.br) para o [curso.dev](https://
 
 - Antes de alterar a aplicação, consulte a estrutura e os padrões já existentes no repositório.
 - Mantenha a documentação e as alterações alinhadas ao código atual.
-- Prefira mudanças simples e consistentes com as dependências e convenções já adotadas no projeto.
