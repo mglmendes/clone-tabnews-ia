@@ -27,14 +27,20 @@ export default async function Home() {
         <p className="eyebrow">ia-news</p>
         <h1 id="page-title">Em Construção</h1>
         <p className="description">
-          Estamos nesse exato momento construindo o ia-news, um lugar na internet para quem trabalha com tecnologia e precisa consumir conteúdos com valor concreto
+          Estamos nesse exato momento construindo o ia-news, um lugar na internet para quem trabalha
+          com tecnologia e precisa consumir conteúdos com valor concreto
         </p>
         <p className="content-count">
           {contentCount === null
             ? 'Não foi possível consultar o total de conteúdos agora.'
             : `${contentCount.toLocaleString('pt-BR')} conteúdos publicados no TabNews`}
         </p>
-        <a className="official-link" href="https://www.tabnews.com.br/" target="_blank" rel="noreferrer">
+        <a
+          className="official-link"
+          href="https://www.tabnews.com.br/"
+          target="_blank"
+          rel="noreferrer"
+        >
           Visite o site oficial do TabNews <span aria-hidden="true">↗</span>
         </a>
       </section>

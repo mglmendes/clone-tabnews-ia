@@ -2,7 +2,8 @@ import './globals.css'
 
 export const metadata = {
   title: 'ia-news — Em Construção',
-  description: 'Estamos construindo um lugar para conteúdos com valor concreto para quem trabalha com tecnologia.',
+  description:
+    'Estamos construindo um lugar para conteúdos com valor concreto para quem trabalha com tecnologia.',
 }
 
 export default function RootLayout({ children }) {
