@@ -25,7 +25,7 @@ export default async function Home() {
     <main className="page">
       <section className="announcement" aria-labelledby="page-title">
         <p className="eyebrow">ia-news</p>
-        <h1 id="page-title">Em Breve</h1>
+        <h1 id="page-title">Em Construção</h1>
         <p className="description">
           Estamos nesse exato momento construindo o ia-news, um lugar na internet para quem trabalha
           com tecnologia e precisa consumir conteúdos com valor concreto
