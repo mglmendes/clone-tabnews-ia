@@ -6,6 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "test:e2e": "npm run build && vitest run",
+    "test": "npm run test:e2e",
     "lint": "eslint",
     "format": "prettier --write .",
     "prepare": "husky"
@@ -21,6 +23,7 @@
     "eslint-config-next": "^16.5.1",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
-    "prettier": "^3.10.3"
+    "prettier": "^3.10.3",
+    "vitest": "^5.1.2"
   }
 }
